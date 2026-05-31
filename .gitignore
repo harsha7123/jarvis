@@ -1,0 +1,25 @@
+# Secrets — NEVER commit these
+.env
+*.key
+
+# Python virtual environment (huge, machine-specific — rebuild from requirements.txt)
+server/venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node dependencies (rebuild with npm install)
+node_modules/
+
+# Generated meeting data (personal/client content — keep private)
+# Remove these lines if you actually want to track sample outputs
+*.html
+*.pdf
+transcript_*.txt
+project_*.json
+summary_*.*
+
+# OS / editor noise
+.DS_Store
+.vscode/
+Thumbs.db

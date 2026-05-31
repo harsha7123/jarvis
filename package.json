@@ -1,0 +1,15 @@
+{
+  "name": "meeting-copilot",
+  "version": "1.0.0",
+  "description": "Private local-first real-time meeting copilot: sees your screen, transcribes both sides locally with Whisper, answers questions, and generates PDF meeting records.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": ["meeting", "copilot", "ai", "whisper", "transcription", "electron", "gemini"],
+  "author": "Nithish",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}
